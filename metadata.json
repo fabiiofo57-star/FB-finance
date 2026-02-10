@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FB finance",
+  "description": "Controle financeiro pessoal inteligente com persistência em nuvem e IA personalizada.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
